@@ -1,0 +1,28 @@
+{
+  "name": "postgresql-bulk-data-generator",
+  "module": "src/index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/bun": "latest",
+    "eslint": "^9.17.0",
+    "eslint-plugin-prettier": "^5.2.1",
+    "eslint-plugin-security": "^3.0.1",
+    "eslint-plugin-unicorn": "^56.0.1",
+    "typescript-eslint": "^8.19.1",
+    "@types/pg": "^8.11.10",
+    "@types/pg-copy-streams": "^1.2.5"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.3.0",
+    "pg": "^8.13.1",
+    "pg-copy-streams": "^6.0.6",
+    "winston": "^3.17.0"
+  }
+}
